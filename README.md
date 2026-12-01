@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Srikavin Sakthivel</h1>
 <p align="center">
-  🎓 Pre-final year CSE student at <b>SRM Institute of Science and Technology, Tiruchirappalli</b><br>
+  🎓 CSE graduate from <b>SRM Institute of Science and Technology, Tiruchirappalli</b><br>
   💡 Passionate about software development, AI, and building scalable tech solutions<br>
   📫 Reach me at: <a href="mailto:srikavin1103@gmail.com">srikavin1103@gmail.com</a> | <a href="https://www.linkedin.com/in/srikavin-sakthivel/">LinkedIn</a>
 </p>
